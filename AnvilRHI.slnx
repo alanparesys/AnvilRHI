@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AnvilRHI.vcxproj" Id="113632de-746e-47a9-8b04-b91b79205d0f" />
+</Solution>
